@@ -1,0 +1,627 @@
+[
+  {
+    "id": "inv-001",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-01",
+    "due_date": "2024-01-31",
+    "items": [
+      {
+        "description": "Cloud Hosting - AWS EC2",
+        "quantity": 720,
+        "unit_price": 0.052,
+        "total": 37.44
+      }
+    ],
+    "subtotal": 37.44,
+    "tax": 3.74,
+    "total": 41.18,
+    "status": "escalated",
+    "created_at": "2024-01-01T10:00:00",
+    "fraud_score": 0.15,
+    "fraud_reasons": [],
+    "escalated_at": "2025-11-17T22:40:53.160603",
+    "escalated": true
+  },
+  {
+    "id": "inv-002",
+    "invoice_number": "INV-2024-002",
+    "vendor": "Cloud Services Inc",
+    "customer": "TechStart Inc",
+    "date": "2024-01-05",
+    "due_date": "2024-02-04",
+    "items": [
+      {
+        "description": "API Calls - REST API",
+        "quantity": 150000,
+        "unit_price": 0.001,
+        "total": 150.0
+      }
+    ],
+    "subtotal": 150.0,
+    "tax": 15.0,
+    "total": 165.0,
+    "status": "approved",
+    "created_at": "2024-01-05T14:30:00",
+    "fraud_score": 0.12,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-003",
+    "invoice_number": "INV-2024-003",
+    "vendor": "Cloud Services Inc",
+    "customer": "Suspicious Co",
+    "date": "2024-01-10",
+    "due_date": "2024-02-09",
+    "items": [
+      {
+        "description": "Premium Support",
+        "quantity": 100,
+        "unit_price": 500.0,
+        "total": 50000.0
+      }
+    ],
+    "subtotal": 50000.0,
+    "tax": 5000.0,
+    "total": 55000.0,
+    "status": "escalated",
+    "created_at": "2024-01-10T09:15:00",
+    "fraud_score": 0.85,
+    "fraud_reasons": [
+      "Unusually high amount compared to historical invoices",
+      "Unit price significantly higher than typical rates",
+      "Customer has no previous payment history"
+    ],
+    "escalated_at": "2025-11-18T04:21:41.307740",
+    "escalated": true
+  },
+  {
+    "id": "inv-004",
+    "invoice_number": "INV-2024-004",
+    "vendor": "Cloud Services Inc",
+    "customer": "Global Solutions",
+    "date": "2024-01-12",
+    "due_date": "2024-02-11",
+    "items": [
+      {
+        "description": "Data Storage - S3",
+        "quantity": 500,
+        "unit_price": 0.023,
+        "total": 11.5
+      }
+    ],
+    "subtotal": 11.5,
+    "tax": 1.15,
+    "total": 12.65,
+    "status": "approved",
+    "created_at": "2024-01-12T11:20:00",
+    "fraud_score": 0.18,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-13142347",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-02-15",
+    "due_date": "2024-03-16",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (720 hours) in us-east-1 region",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.44
+      }
+    ],
+    "subtotal": 37.44,
+    "tax": 3.744,
+    "total": 41.184,
+    "status": "escalated",
+    "created_at": "2025-11-16T03:07:43.758294",
+    "fraud_score": 0.7,
+    "fraud_reasons": [
+      "Unusually high amounts compared to historical invoices",
+      "Suspicious unit prices or quantities"
+    ],
+    "escalated_at": "2025-12-04T06:30:25.262296",
+    "escalated": true
+  },
+  {
+    "id": "inv-0888bb10",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-02-15",
+    "due_date": "2024-03-16",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1) for 720 hours",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.44
+      }
+    ],
+    "subtotal": 37.44,
+    "tax": 3.744,
+    "total": 41.184,
+    "status": "escalated",
+    "created_at": "2025-11-16T03:27:03.548717",
+    "fraud_score": 0.5,
+    "fraud_reasons": [
+      "Unusually high amounts compared to historical invoices",
+      "Round numbers that seem arbitrary"
+    ],
+    "escalated_at": "2025-11-16T06:50:46.864922",
+    "escalated": true
+  },
+  {
+    "id": "inv-c939ca5e",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-02-15",
+    "due_date": "2024-03-16",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium in us-east-1 region with instance type t3.medium",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.44
+      }
+    ],
+    "subtotal": 37.44,
+    "tax": 3.744,
+    "total": 41.184,
+    "status": "flagged",
+    "created_at": "2025-11-16T16:53:23.414472",
+    "fraud_score": 0.8,
+    "fraud_reasons": [
+      "The total amount ($41.184) is very close to a round number and exceeds the average amount of previous invoices (avg: $41.18).",
+      "The quantity of AWS EC2 instances (720.0) is the same as in two previous invoices, but with slightly different descriptions.",
+      "There are no significant changes in the vendor or customer information that would justify such a high invoice total."
+    ]
+  },
+  {
+    "id": "inv-8fb622a2",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-02-15",
+    "due_date": "2024-03-16",
+    "items": [
+      {
+        "description": "AWS EC2 instance (t3.medium) - us-east-1 - 720 hours",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.44
+      }
+    ],
+    "subtotal": 37.44,
+    "tax": 3.744,
+    "total": 41.184,
+    "status": "escalated",
+    "created_at": "2025-11-17T00:03:11.946057",
+    "fraud_score": 0.7,
+    "fraud_reasons": [
+      "Unusually high amounts compared to historical invoices (41.184 > average)",
+      "Suspicious unit prices or quantities (unit_price=0.052 and quantity=720.0 seem consistent with AWS EC2 instance costs, but still uncommon for this customer)",
+      "Invoice amount doesn't match typical patterns (41.184 is above the average total)"
+    ],
+    "escalated_at": "2025-11-17T00:04:08.468113",
+    "escalated": true
+  },
+  {
+    "id": "inv-pending-001",
+    "invoice_number": "INV-2024-100",
+    "vendor": "Cloud Services Inc",
+    "customer": "MidTech Solutions",
+    "date": "2024-11-15",
+    "due_date": "2024-12-15",
+    "items": [
+      {
+        "description": "Cloud Hosting - AWS EC2 t3.large instances",
+        "quantity": 1440,
+        "unit_price": 0.0832,
+        "total": 119.81
+      }
+    ],
+    "subtotal": 119.81,
+    "tax": 11.98,
+    "total": 131.79,
+    "status": "approved",
+    "created_at": "2024-11-15T10:30:00",
+    "fraud_score": 0.55,
+    "fraud_reasons": [
+      "Invoice amount is moderately higher than typical customer invoices",
+      "Quantity increase from previous invoices may need verification"
+    ],
+    "approved_at": "2025-11-17T00:15:24.968226",
+    "approved_by": "manager"
+  },
+  {
+    "id": "inv-pending-002",
+    "invoice_number": "INV-2024-101",
+    "vendor": "Cloud Services Inc",
+    "customer": "DataFlow Inc",
+    "date": "2024-11-16",
+    "due_date": "2024-12-16",
+    "items": [
+      {
+        "description": "Database Queries - PostgreSQL execution",
+        "quantity": 750000,
+        "unit_price": 0.00015,
+        "total": 112.5
+      }
+    ],
+    "subtotal": 112.5,
+    "tax": 11.25,
+    "total": 123.75,
+    "status": "approved",
+    "created_at": "2024-11-16T14:20:00",
+    "fraud_score": 0.48,
+    "fraud_reasons": [
+      "Query volume increase from baseline requires review",
+      "Unit price slightly higher than standard rate"
+    ],
+    "approved_at": "2025-11-17T22:41:32.281371",
+    "approved_by": "manager"
+  },
+  {
+    "id": "inv-pending-003",
+    "invoice_number": "INV-2024-102",
+    "vendor": "Cloud Services Inc",
+    "customer": "StartupXYZ",
+    "date": "2024-11-17",
+    "due_date": "2024-12-17",
+    "items": [
+      {
+        "description": "API Calls - REST API requests processed",
+        "quantity": 250000,
+        "unit_price": 0.0012,
+        "total": 300.0
+      }
+    ],
+    "subtotal": 300.0,
+    "tax": 30.0,
+    "total": 330.0,
+    "status": "rejected",
+    "created_at": "2024-11-17T09:15:00",
+    "fraud_score": 0.62,
+    "fraud_reasons": [
+      "Significant increase in API call volume compared to historical data",
+      "Round number total ($330.00) may need verification",
+      "Customer has limited payment history"
+    ],
+    "rejected_at": "2025-11-17T00:20:40.282083",
+    "rejected_by": "manager",
+    "rejection_reason": "Based on the Fraud detection reason"
+  },
+  {
+    "id": "inv-pending-004",
+    "invoice_number": "INV-2024-103",
+    "vendor": "Cloud Services Inc",
+    "customer": "Enterprise Corp",
+    "date": "2024-11-18",
+    "due_date": "2024-12-18",
+    "items": [
+      {
+        "description": "Premium Support Hours - Priority support",
+        "quantity": 20,
+        "unit_price": 175.0,
+        "total": 3500.0
+      }
+    ],
+    "subtotal": 3500.0,
+    "tax": 350.0,
+    "total": 3850.0,
+    "status": "approved",
+    "created_at": "2024-11-18T11:45:00",
+    "fraud_score": 0.45,
+    "fraud_reasons": [
+      "Support hours quantity is higher than typical monthly usage",
+      "Unit price is at premium tier - verify service level agreement"
+    ],
+    "approved_at": "2025-11-17T00:21:19.106737",
+    "approved_by": "manager"
+  },
+  {
+    "id": "inv-6893a463",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-11-17T00:24:44.495259",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-f41574e6",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-11-17T00:26:58.941615",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-297fc9f1",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-11-17T22:43:56.608120",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-f96eb261",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-11-18T04:25:16.951796",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-11a97b7f",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-11-21T07:00:38.699576",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-8b0cfbf5",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-11-21T07:12:20.078704",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-2882a87b",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T07:46:37.345909",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-386d06dc",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T07:55:25.425298",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-6f952453",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 41.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T07:59:36.449149",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-79496ae3",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T08:16:04.179713",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-d7e17b3c",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 40.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T08:18:10.998111",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-6ca2f667",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 41.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T09:17:17.401296",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  },
+  {
+    "id": "inv-d5d42568",
+    "invoice_number": "INV-2024-001",
+    "vendor": "Cloud Services Inc",
+    "customer": "Acme Corp",
+    "date": "2024-01-15",
+    "due_date": "2024-02-14",
+    "items": [
+      {
+        "description": "AWS EC2 instance - t3.medium (us-east-1, t3.medium)",
+        "quantity": 720.0,
+        "unit_price": 0.052,
+        "total": 37.296
+      }
+    ],
+    "subtotal": 37.296,
+    "tax": 3.7304,
+    "total": 41.0264,
+    "status": "approved",
+    "created_at": "2025-12-04T09:17:42.509576",
+    "fraud_score": 0.0,
+    "fraud_reasons": []
+  }
+]

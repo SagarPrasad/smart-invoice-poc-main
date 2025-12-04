@@ -1,0 +1,77 @@
+version: "3.8"
+
+services:
+  # ollama:
+  #   image: ollama/ollama:latest
+  #   container_name: smart-invoice-ollama
+  #   ports:
+  #     - "11434:11434"
+  #   volumes:
+  #     - ollama_data:/root/.ollama
+  #   networks:
+  #     - smart-invoice-network
+  #   # Start ollama and pull the model automatically
+  #   entrypoint: ["/bin/sh", "-c"]
+  #   command:
+  #     - |
+  #       /bin/ollama serve &
+  #       sleep 10
+  #       echo "Pulling llama3:8b model..."
+  #       /bin/ollama pull llama3:8b
+  #       echo "Model ready!"
+  #       wait
+
+  ai-service:
+    build:
+      context: ./ai-service
+      dockerfile: Dockerfile
+    container_name: smart-invoice-ai
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - OLLAMA_URL=http://host.docker.internal:11434
+    volumes:
+      - ./ai-service:/app
+      - ./ai-service/data:/app/data
+      - ./ai-service/logs:/app/logs
+    # depends_on:
+    #   ollama:
+    #     condition: service_started
+    networks:
+      - smart-invoice-network
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: smart-invoice-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
+      - BACKEND_URL=http://ai-service:8000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+      - /app/.next
+    depends_on:
+      - ai-service
+    networks:
+      - smart-invoice-network
+    command: npm run dev
+
+networks:
+  smart-invoice-network:
+    driver: bridge
+
+volumes:
+  ollama_data:
